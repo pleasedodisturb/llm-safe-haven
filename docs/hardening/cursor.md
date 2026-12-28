@@ -122,6 +122,19 @@ developer opens a project folder. No trust prompt, no confirmation, no sandbox i
 This is not a bug in the traditional sense -- it is the default configuration working as
 designed, but with dangerous security implications.
 
+### CVE-2026-156671 -- Command Links in Git Commit Metadata (December 2026, CVSS 8.6)
+
+Cursor renders a commit's author name, author email, and message into trusted Markdown
+hovers in the blame, timeline, and source-control graph views. Author fields are not
+neutralized, so a commit can carry a `command:` link. One click on it runs an editor command
+with no confirmation, and editor commands can drive the integrated terminal.
+
+VS Code fixed the same code in 1.106. The advisory names no fixed Cursor version: it is
+pending vendor confirmation. Until one is published, do not click links in blame, timeline,
+or commit-graph hovers in a repository you do not control.
+
+Source: [GitHub Advisory Database](https://github.com/advisories/GHSA-qvf3-59hr-4xp8)
+
 ## Hardening Steps
 
 ### 0. Treat `git.exe` binary planting as unfixed (CVE-2026-63093)
