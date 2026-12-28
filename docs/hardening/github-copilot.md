@@ -130,6 +130,19 @@ Security Review, Gemini CLI Action, and GitHub Copilot Agent simultaneously:
 The pattern applies to any AI agent that ingests untrusted GitHub data with access to
 execution tools and production secrets in the same runtime.
 
+### August to December 2026 -- Five More Copilot CVEs
+
+Microsoft's advisories give almost no detail, and the GitHub Advisory Database entries list
+no affected or fixed versions. Update Copilot and VS Code to the current release.
+
+| CVE | Published | CVSS | Issue |
+|-----|-----------|------|-------|
+| [CVE-2026-70335](https://github.com/advisories/GHSA-hj52-q5wj-vpwg) | Aug 11 | 7.8 | OS command injection in Copilot and VS Code, local privilege escalation |
+| [CVE-2026-81380](https://github.com/advisories/GHSA-r64m-65x5-h3wx) | Sep 8 | 5.3 | Command injection in Copilot and VS Code, information disclosure over the network |
+| [CVE-2026-81381](https://github.com/advisories/GHSA-8qwj-prhm-6mp3) | Sep 8 | 6.5 | Insufficiently protected credentials in Copilot and VS Code |
+| [CVE-2026-83953](https://github.com/advisories/GHSA-5pr7-c8pm-c229) | Nov 10 | 5.5 | Command injection in Copilot, local information disclosure |
+| [CVE-2026-132567](https://github.com/advisories/GHSA-47cw-p99v-6rqw) | Dec 8 | 7.8 | Uncontrolled search path in Copilot, local code execution |
+
 ## Hardening Steps
 
 ### 1. Enable Workspace Trust
